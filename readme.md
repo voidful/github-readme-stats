@@ -78,6 +78,8 @@ Visit <https://indiafightscorona.giveindia.org> and make a small donation to hel
 
 </p>
 
+When changing a [theme](themes), compare the same card in both light and dark surroundings. Try a long repository name and an empty metric, then check whether the label still fits beside its value. See [card source](src), [tests](tests) and [package scripts](package.json).
+
 # Features
 
 -   [GitHub Stats Card](#github-stats-card)
